@@ -1,18 +1,270 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-    <title>My Portfolio</title>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Lella Sri Reshma | Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>Welcome to My Portfolio</h1>
+    <!-- HEADER -->
+    <header>
 
-    <p>I am an ECE student learning Software Development.</p>
+        <h1>Lella Sri Reshma</h1>
 
-    <button onclick="showMessage()">Click Me</button>
+        <p>ECE Student | Aspiring Software Engineer</p>
+
+        <!-- NAVIGATION -->
+        <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- INTRODUCTION -->
+        <section id="home">
+
+            <h2>Hello, I'm Reshma!</h2>
+
+            <p>
+                I am an Electronics and Communication
+                Engineering student interested in
+                software development and problem solving.
+            </p>
+
+            <p>
+                I am currently learning Java, Data Structures
+                and Algorithms, and web development.
+            </p>
+
+        </section>
+
+
+        <!-- ABOUT ME -->
+        <section id="about">
+
+            <h2>About Me</h2>
+
+            <p>
+                I am pursuing B.Tech in Electronics and
+                Communication Engineering at G. Narayanamma
+                Institute of Technology and Science.
+            </p>
+
+            <p>
+                I enjoy solving programming problems,
+                learning new technologies and building
+                software projects.
+            </p>
+
+            <p>
+                My goal is to become a Software Development
+                Engineer.
+            </p>
+
+        </section>
+
+
+        <!-- EDUCATION -->
+        <section id="education">
+
+            <h2>Education</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Qualification</th>
+                        <th>Institution</th>
+                        <th>Score</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>B.Tech - ECE</td>
+                        <td>GNITS</td>
+                        <td>9.55 CGPA</td>
+                    </tr>
+
+                    <tr>
+                        <td>Intermediate</td>
+                        <td>Sri Aadya Junior College</td>
+                        <td>96.5%</td>
+                    </tr>
+
+                    <tr>
+                        <td>CBSE</td>
+                        <td>Prerana School</td>
+                        <td>88.8%</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- SKILLS -->
+        <section id="skills">
+
+            <h2>Technical Skills</h2>
+
+            <h3>Programming Languages</h3>
+
+            <ul>
+                <li>Java</li>
+                <li>C</li>
+                <li>Python</li>
+            </ul>
+
+            <h3>Web Technologies</h3>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript - Learning</li>
+            </ul>
+
+            <h3>Other Skills</h3>
+
+            <ul>
+                <li>Data Structures and Algorithms</li>
+                <li>SQL</li>
+                <li>Git and GitHub</li>
+            </ul>
+
+        </section>
+
+
+        <!-- PROJECTS -->
+        <section id="projects">
+
+            <h2>Projects</h2>
+
+            <article>
+
+                <h3>Personal Portfolio Website</h3>
+
+                <p>
+                    A personal portfolio website built
+                    using HTML, CSS and JavaScript.
+                </p>
+
+                <p>Status: In Progress</p>
+
+                <a href="https://github.com/lellasrireshma-cloud/portfolio"
+                   target="_blank">
+                    View GitHub Repository
+                </a>
+
+            </article>
+
+            <article>
+
+                <h3>FlashSale - E-Commerce Backend</h3>
+
+                <p>
+                    A planned Java backend project focused
+                    on handling high-concurrency purchase
+                    requests and preventing stock overselling.
+                </p>
+
+                <p>Status: Planned</p>
+
+            </article>
+
+        </section>
+
+
+        <!-- CONTACT -->
+        <section id="contact">
+
+            <h2>Contact Me</h2>
+
+            <p>Email:
+                <a href="mailto:lellasrireshma@gmail.com">
+                    lellasrireshma@gmail.com
+                </a>
+            </p>
+
+            <p>
+                GitHub:
+                <a href="https://github.com/lellasrireshma-cloud"
+                   target="_blank">
+                    My GitHub Profile
+                </a>
+            </p>
+
+            <form>
+
+                <label for="name">Your Name:</label>
+
+                <input type="text"
+                       id="name"
+                       name="name"
+                       required>
+
+                <br><br>
+
+                <label for="email">Your Email:</label>
+
+                <input type="email"
+                       id="email"
+                       name="email"
+                       required>
+
+                <br><br>
+
+                <label for="message">Your Message:</label>
+
+                <textarea id="message"
+                          name="message"
+                          required></textarea>
+
+                <br><br>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 Lella Sri Reshma.
+            All rights reserved.
+        </p>
+
+    </footer>
 
     <script src="script.js"></script>
+
 </body>
+
 </html>
