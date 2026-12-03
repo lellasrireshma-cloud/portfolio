@@ -1,18 +1,338 @@
+/* =====================================
+   1. UNIVERSAL SELECTOR
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =====================================
+   2. BODY
+===================================== */
 
 body {
-    background-color: lightblue;
-    text-align: center;
-    font-family: Arial;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #334155;
+    line-height: 1.6;
 }
 
-h1 {
-    color: darkblue;
+
+/* =====================================
+   3. HEADER
+===================================== */
+
+header {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
 }
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 5px;
+    color: #ffffff;
+}
+
+header p {
+    font-size: 17px;
+    color: #cbd5e1;
+    margin-bottom: 20px;
+}
+
+
+/* =====================================
+   4. NAVIGATION
+===================================== */
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    margin: 5px 12px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+
+/* =====================================
+   5. MAIN CONTENT
+===================================== */
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+
+/* =====================================
+   6. ALL SECTIONS
+===================================== */
+
+section {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+
+/* =====================================
+   7. SECTION HEADINGS
+===================================== */
+
+section h2 {
+    color: #0f172a;
+    font-size: 26px;
+    margin-bottom: 18px;
+    border-bottom: 3px solid #2563eb;
+    padding-bottom: 8px;
+}
+
+
+/* =====================================
+   8. PARAGRAPHS
+===================================== */
+
+section p {
+    font-size: 16px;
+    margin-bottom: 12px;
+    color: #475569;
+}
+
+
+/* =====================================
+   9. INTRODUCTION
+===================================== */
+
+#home {
+    background-color: #eff6ff;
+    padding: 45px 30px;
+}
+
+#home h2 {
+    font-size: 32px;
+    color: #1d4ed8;
+}
+
+
+/* =====================================
+   10. EDUCATION TABLE
+===================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #1e293b;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+td {
+    padding: 13px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+tr:hover {
+    background-color: #eff6ff;
+}
+
+
+/* =====================================
+   11. SKILLS
+===================================== */
+
+#skills h3 {
+    color: #1d4ed8;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    font-size: 19px;
+}
+
+#skills ul {
+    padding-left: 25px;
+    margin-bottom: 15px;
+}
+
+#skills li {
+    padding: 4px 0;
+    color: #475569;
+}
+
+
+/* =====================================
+   12. PROJECT CARDS
+===================================== */
+
+#projects article {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #2563eb;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 18px;
+}
+
+#projects article h3 {
+    color: #1e293b;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+#projects article p {
+    margin-bottom: 8px;
+}
+
+
+/* =====================================
+   13. LINKS
+===================================== */
+
+a {
+    color: #2563eb;
+}
+
+section a {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+section a:hover {
+    color: #1e40af;
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   14. CONTACT FORM
+===================================== */
+
+form {
+    margin-top: 25px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #1e293b;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+
+/* =====================================
+   15. BUTTON
+===================================== */
 
 button {
-    padding: 10px 20px;
-    background-color: navy;
+    background-color: #2563eb;
     color: white;
     border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
     cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+
+/* =====================================
+   16. FOOTER
+===================================== */
+
+footer {
+    background-color: #0f172a;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 22px;
+    margin-top: 30px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+
+/* =====================================
+   17. RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        margin: 6px;
+        font-size: 13px;
+    }
+
+    main {
+        padding: 0 12px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    section h2 {
+        font-size: 22px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th,
+    td {
+        padding: 8px;
+    }
+
 }
